@@ -26,6 +26,8 @@ def main() -> None:
     with open(output_path, "w", encoding="utf-8") as f:
         f.write(line + "\n")
     print(f"Wrote {len(line)} characters to {output_path}")
+    # Revision: also echo the line itself so the run shows what was written.
+    print(line)
 
 
 if __name__ == "__main__":
